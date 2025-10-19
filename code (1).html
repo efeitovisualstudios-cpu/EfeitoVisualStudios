@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efeito Visual Studios - Orçamentos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #007BFF, #DC3545, #6F42C1);
+            color: white;
+            text-align: center;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header img {
+            max-width: 100px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .pacotes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .pacote {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+        .pacote:hover {
+            transform: scale(1.05);
+        }
+        .pacote h2 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        .pacote ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        .pacote li {
+            margin-bottom: 5px;
+        }
+        .pacote .preco {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+        .whatsapp-btn:hover {
+            background: #128C7E;
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 10px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 10px;
+            }
+            .pacotes {
+                flex-direction: column;
+                align-items: center;
+            }
+            .pacote {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="placeholder-logo.png" alt="Logo Efeito Visual Studios"> <!-- Substitua pelo caminho da sua logo -->
+        <h1>Efeito Visual Studios</h1>
+        <nav>
+            <a href="index.html">Quem Somos</a>
+            <a href="orcamentos.html">Orçamentos</a>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <h2>Nossos Pacotes de Orçamentos</h2>
+        <div class="pacotes">
+            <div class="pacote">
+                <h2>🟢 Pacote Digital — Presença Online</h2>
+                <ul>
+                    <li>12 posts feed/mês (3 por semana)</li>
+                    <li>8 stories/mês</li>
+                    <li>Criação da identidade visual</li>
+                    <li>Relatório mensal</li>
+                </ul>
+                <div class="preco">R$600/mês</div>
+            </div>
+            <div class="pacote">
+                <h2>🔵 Pacote Completo — Visibilidade Total</h2>
+                <ul>
+                    <li>16 posts + 4 Reels + 12 stories</li>
+                    <li>1 arte para banner/lona por mês</li>
+                    <li>Estratégia de crescimento + hashtags</li>
+                    <li>1 campanha de anúncio (cliente paga orçamento)</li>
+                    <li>Relatório e consultoria quinzenal</li>
+                </ul>
+                <div class="preco">R$1.200–R$1.800/mês</div>
+            </div>
+            <div class="pacote">
+                <h2>🔴 Pacote Premium — Digital + Impressão</h2>
+                <ul>
+                    <li>Gestão completa do Instagram</li>
+                    <li>Criação de conteúdo + anúncios + artes impressas</li>
+                    <li>Impressão e instalação de 1 material físico por mês (banner/adesivo)</li>
+                    <li>Atendimento direto + relatórios semanais</li>
+                </ul>
+                <div class="preco">R$2.500+</div>
+            </div>
+            <div class="pacote">
+                <h2>🟡 Serviços Avulsos</h2>
+                <ul>
+                    <li>Impressão de lona: R$45/m²</li>
+                    <li>Adesivo impresso: R$55/m²</li>
+                    <li>Instalação: sob orçamento</li>
+                    <li>Criação de arte: R$60 a R$200 por peça</li>
+                    <li>Reels profissional: R$150–R$300</li>
+                    <li>Logo: a partir de R$300</li>
+                </ul>
+                <div class="preco">Preços variados</div>
+            </div>
+        </div>
+        <a href="https://wa.me/message/HPVYNZT5UKQ5L1" class="whatsapp-btn" target="_blank">Falar no WhatsApp</a>
+    </div>
+    
+    <footer>
+        <p>Contato: email@efeitovisualstudios.com | Telefone: +55 61 8625-2884</p>
+    </footer>
+    
+    <script>
+        // Script simples para animação (opcional)
+        document.addEventListener('DOMContentLoaded', function() {
+            const pacotes = document.querySelectorAll('.pacote');
+            pacotes.forEach(pacote => {
+                pacote.addEventListener('click', () => {
+                    alert('Entre em contato para mais detalhes!');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
